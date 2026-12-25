@@ -1,64 +1,50 @@
 [
   {
-    "country": "Argentina",
-    "ip": "200.70.56.84",
-    "port": "1080",
+    "country": "Honduras",
+    "ip": "181.115.75.102",
+    "port": "5678",
     "type": "socks4",
     "anonymity": "elite"
   },
   {
-    "country": "Indonesia",
-    "ip": "203.190.112.219",
+    "country": "Viet Nam",
+    "ip": "14.232.166.150",
+    "port": "5678",
+    "type": "socks4",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Viet Nam",
+    "ip": "116.100.222.218",
     "port": "1080",
     "type": "socks4",
     "anonymity": "elite"
   },
   {
     "country": "Viet Nam",
-    "ip": "115.74.158.0",
+    "ip": "116.107.181.216",
     "port": "1080",
-    "type": "socks4",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Nepal",
-    "ip": "124.41.228.156",
-    "port": "1080",
-    "type": "socks4",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Pakistan",
-    "ip": "103.86.135.118",
-    "port": "1080",
-    "type": "socks4",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "81.26.186.169",
-    "port": "10808",
     "type": "socks4",
     "anonymity": "elite"
   },
   {
     "country": "Viet Nam",
-    "ip": "171.250.222.150",
+    "ip": "116.107.176.239",
     "port": "1080",
     "type": "socks4",
     "anonymity": "elite"
   },
   {
-    "country": "Netherlands",
-    "ip": "185.233.184.73",
-    "port": "2080",
+    "country": "Ukraine",
+    "ip": "178.210.129.230",
+    "port": "1080",
     "type": "socks4",
     "anonymity": "elite"
   },
   {
     "country": "Viet Nam",
-    "ip": "115.74.155.76",
-    "port": "1080",
+    "ip": "14.241.182.44",
+    "port": "5678",
     "type": "socks4",
     "anonymity": "elite"
   }
